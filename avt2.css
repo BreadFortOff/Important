@@ -1,0 +1,67 @@
+div.fir{
+    position: relative;
+    background-color: red;
+    height: 100px;
+    text-align: center;
+    top: -22px;
+}
+
+div.form{
+    position: relative;
+    background-color: red;
+    width: 500px;
+    height: 650px;
+    left: 500px;
+    border-radius: 50px;
+}
+
+.one{
+    position: relative;
+    width: 400px;
+    left: 50px;
+    height: 50px;
+    border-radius: 50px;
+}
+
+.o{
+    position: relative;
+    text-align: center;
+}
+
+.two{
+    position: relative;
+    width: 400px;
+    left: 50px;
+    height: 50px;
+    border-radius: 50px;
+}
+.three{
+    position: relative;
+    width: 400px;
+    left: 50px;
+    height: 50px;
+    border-radius: 50px;
+}
+.four{
+    position: relative;
+    width: 400px;
+    left: 50px;
+    height: 50px;
+    border-radius: 50px;
+}
+
+
+.five{
+    position: relative;
+    left: 50px;
+    width: 400px;
+    height: 75px;
+    border-radius: 25px;
+    top: 10px;
+
+}
+
+.warning{
+    color: rgb(108, 31, 31);color: rgb(108, 31, 31);
+    font-style: oblique;
+}

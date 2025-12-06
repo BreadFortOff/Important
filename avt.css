@@ -1,0 +1,36 @@
+div.fir{
+    position: relative;
+    background-color: red;
+    height: 100px;
+    text-align: center;
+    top: -22px;
+}
+
+div.form{
+    position: relative;
+    background-color: red;
+    width: 500px;
+    height: 200px;
+    left: 500px;
+    border-radius: 50px;
+}
+
+.one{
+    position: relative;
+    left: 50px;
+    width: 400px;
+    height: 75px;
+    border-radius: 25px;
+    top: 10px;
+
+}
+
+.two{
+    position: relative;
+    left: 50px;
+    width: 400px;
+    height: 75px;
+    border-radius: 25px;
+    top: 20px;
+
+}

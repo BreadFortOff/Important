@@ -1,0 +1,14 @@
+div.div1{
+    position: relative;
+    top: 40px;
+    left: 200px;
+    width: 1500px;
+}
+
+.my-element {
+    display: inline-block;
+    margin: 0 0.5rem;
+  
+    animation: pulse;
+    animation-duration: 2s; /* don't forget to set a duration! */
+  }

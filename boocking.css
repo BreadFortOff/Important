@@ -1,0 +1,124 @@
+.one{
+    position: relative;
+    background-color: blue;
+    width: 1600px;
+    height: 300px;
+    top: -12px;
+}
+.xc{
+    position: relative;
+    width: 90px;
+    top: 20px;
+    left: 400px;
+}
+
+.two{
+    position: relative;
+    left: 50px;
+    top: -190px;
+    color: white;
+    width: 100px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.pp{
+    position: inherit;
+    left: 1170px;
+    top: -105px;
+}
+.ll{
+    position: inherit;
+    left: 1360px;
+    top: -143px;
+}
+
+.five{
+    position: relative;
+    color: white;
+    left: 700px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    top: -59px;
+}
+
+.six{
+    position: relative;
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    left: 520px;
+    top: -20px;
+}
+
+.seven{
+    position: relative;
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    left: 540px;
+    top: -20px;
+}
+
+button.eight{
+    position: relative;
+    left: 1160px;
+    top: -70px;
+    height: 40px;
+    width: 100px;
+    border-radius: 20px;
+    background-color: white;
+    color: blue;
+}
+
+.nine{
+    position: relative;
+    top: -160px;
+    color: white;
+    left: 50px;
+    width: 400px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.ten{
+    position: relative;
+    left: 50px;
+    top: -180px;
+}
+
+.eleven{
+    position: relative;
+    color: white;
+    left: 50px;
+    top: -160px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.twelve{
+    position: relative;
+    background-color: orange;
+    width: 760px;
+    height: 50px;
+    left: 350px;
+    top: -150px;
+    border-radius: 10px;
+}
+
+.ooo{
+    position: relative;
+    width: 350px;
+    left: 10px;
+    top: 5px;
+}
+
+
+.aaa{
+    position: relative;
+    width: 300px;
+    left: 370px;
+    top: -33px;
+}
+
+.vv{
+    position: relative;
+    left: 680px;
+    top: -70px;
+}

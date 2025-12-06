@@ -1,0 +1,502 @@
+img.x1{
+    width: 1611px;
+    height: 1040px;
+    position: relative;
+    margin-left: -100px;
+    margin-top: -10px;
+}
+
+div.sol{
+    width: 100px;
+    height: 100px;
+    border-radius: 250px;
+    background-color: yellow;
+    position: relative;
+    z-index: 100;
+    top: -650px;
+    right: -670px;
+
+}
+
+div.merc{
+    width: 25px;
+    height: 25px;
+    border-radius: 50px;
+    background-color: orange;
+    position: relative;
+    z-index: 1;
+    left: 36px;
+    top: 40px;
+    animation: 2s merc linear infinite;
+    
+}   
+
+@keyframes merc {
+    from{
+        transform: rotate(0turn) translateY(100px) translateY(0.1%) rotate(1turn); 
+    }
+    to{
+        transform: rotate(1turn) translateY(100px) translateY(0.1%) rotate(0turn);
+    }
+}
+
+div.ven{
+    width: 35px;
+    height: 35px;
+    border-radius: 100px;
+    background-color: rgb(202, 160, 83);
+    position: relative;
+    z-index: 2;
+    left: 33px;
+    top: 10px;
+    animation: 3s ven linear infinite;
+}   
+
+@keyframes ven {
+    from{
+        transform: rotate(0turn) translateY(150px) translateY(0.1%) rotate(1turn); 
+    }
+    to{
+        transform: rotate(1turn) translateY(150px) translateY(0.1%) rotate(0turn);
+    }
+}
+
+div.earth{
+    width: 45px;
+    height: 45px;
+    border-radius: 100px;
+    background-color: blue;
+    position: relative;
+    z-index: 3;
+    left: 27px;
+    top: -30px;
+    animation: 5s earth linear infinite;
+}
+
+@keyframes earth {
+    from{
+        transform: rotate(0turn) translateY(200px) translateY(0.1%) rotate(1turn); 
+    }
+    to{
+        transform: rotate(1turn) translateY(200px) translateY(0.1%) rotate(0turn);
+    }
+}
+
+div.moon{
+    width: 25px;
+    height: 25px;
+    border-radius: 100px;
+    background-color: gray;
+    position: relative;
+    z-index: 5;
+    left: 10px;
+    top: 10px;
+    animation: 2s moon linear infinite;
+}
+
+@keyframes moon {
+    from{
+        transform: rotate(0turn) translateY(50px) translateY(0.1%) rotate(1turn); 
+    }
+    to{
+        transform: rotate(1turn) translateY(50px) translateY(0.1%) rotate(0turn);
+    }
+}
+
+div.mars{
+    width: 50px;
+    height: 50px;
+    border-radius: 100px;
+    background-color: rgb(180, 41, 41);
+    position: relative;
+    z-index: 4;
+    left: 23px;
+    top: -80px;
+    animation: 6s mars linear infinite;
+}
+
+@keyframes mars {
+    from{
+        transform: rotate(0turn) translateY(275px) translateY(0.1%) rotate(1turn); 
+    }
+    to{
+        transform: rotate(1turn) translateY(275px) translateY(0.1%) rotate(0turn);
+    }
+}
+
+div.jup{
+    width: 65px;
+    height: 65px;
+    border-radius: 100px;
+    background-color: rgb(120, 89, 31);
+    position: relative;
+    z-index: 5;
+    left: 17px;
+    top: -140px;
+    animation: 7s jup linear infinite;
+}
+
+@keyframes jup {
+    from{
+        transform: rotate(0turn) translateY(-350px) translateY(0.1%) rotate(1turn); 
+    }
+    to{
+        transform: rotate(1turn) translateY(-350px) translateY(0.1%) rotate(0turn);
+    }
+}
+
+div.sat{
+    width: 55px;
+    height: 55px;
+    border-radius: 100px;
+    background-color: rgb(156, 156, 121);
+    position: relative;
+    z-index: 6;
+    left: 23px;
+    top: -200px;
+    animation: 8s sat linear infinite;
+}
+
+@keyframes sat {
+    from{
+        transform: rotate(0turn) translateY(-440px) translateY(0.1%) rotate(1turn); 
+    }
+    to{
+        transform: rotate(1turn) translateY(-440px) translateY(0.1%) rotate(0turn);
+    }
+}
+
+div.kru{
+    width: 60px;
+    height: 60px;
+    border-radius: 100px;
+    position: relative;
+    border: 15px solid rgb(197, 197, 171);
+    z-index: 5;
+    top: -17px;
+    left: -17px;
+}
+
+div.ur{
+    width: 55px;
+    height: 55px;
+    border-radius: 100px;
+    background-color: lightskyblue;
+    position: relative;
+    z-index: 6;
+    left: 23px;
+    top: -250px;
+    animation: 10s ur linear infinite;
+}
+
+@keyframes ur {
+    from{
+        transform: rotate(0turn) translateY(-490px) translateY(0.1%) rotate(1turn); 
+    }
+    to{
+        transform: rotate(1turn) translateY(-490px) translateY(0.1%) rotate(0turn);
+    }
+}
+
+div.nep{
+    width: 55px;
+    height: 55px;
+    border-radius: 100px;
+    background-color: darkblue;
+    position: relative;
+    z-index: 6;
+    left: 23px;
+    top: -310px;
+    animation: 12s nep linear infinite;
+}
+
+@keyframes nep {
+    from{
+        transform: rotate(0turn) translateY(-560px) translateY(0.1%) rotate(1turn); 
+    }
+    to{
+        transform: rotate(1turn) translateY(-560px) translateY(0.1%) rotate(0turn);
+    }
+}
+
+div.met1{
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+    background-color: brown;
+    position: relative;
+    z-index: 10;
+    top: -1200px;
+    left: 700px;
+    animation: 6s ud linear;
+}
+
+div.met2{
+    width: 10px;
+    height: 10px;
+    border-radius: 10px;
+    position: relative;
+    z-index: 11;
+    background-color: rgb(200, 33, 33);
+    left: 15px;
+    animation: 6s ud3 linear;
+}
+
+@keyframes ud {
+    50%{
+        transform: translate(-500px, 400px);
+    }
+    from{
+        transform: translate(0, 0);
+    }
+    to{
+        transform: translate(300px, 1700px);
+    }
+}
+
+div.met3{
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+    background-color: brown;
+    position: relative;
+    z-index: 10;
+    top: -1000px;
+    left: -100px;
+    animation: 6s ud2 linear;
+}
+
+@keyframes ud2 {
+    50%{
+        transform: translate(300px, 200px);
+    }
+    from{
+        transform: translate(0, 0);
+    }
+    to{
+        transform: translate(50px, 700px);
+    }
+}
+
+@keyframes ud3 {
+    50%{
+        transform: translate(0, 0);
+    }
+    from{
+        transform: translate(0, 0);
+    }
+    to{
+        transform: translate(600px, 1700px);
+    }
+}
+
+img.r1{
+    width: 100px;
+    height: 100px;
+    position: relative;
+    z-index: 13;
+    top: -1300px;
+    left: 700px;
+    animation: 7s com linear;
+}
+
+@keyframes com {
+    from{
+        transform: translate(1300px,-700px);
+    }
+    to{
+        transform: translate(-1000px, 1000px);
+    }
+}
+
+div.glaz1{
+    width: 20px;
+    height: 30px;
+    background-color: black;
+    position: relative;
+    z-index: 104;
+    border-radius: 15px;
+    top: -1020px;
+    left:710px;
+    animation: 7s glaz1 linear;
+}
+
+div.glaz2{
+    width: 20px;
+    height: 30px;
+    background-color: black;
+    position: relative;
+    z-index: 104;
+    border-radius: 15px;
+    top: -1050px;
+    left:670px;
+    animation: 7s glaz2 linear;
+}
+
+div.rot{
+    width: 15px;
+    height: 30px;
+    background-color: black;
+    position: relative;
+    z-index: 104;
+    border-radius: 15px;
+    rotate: -60deg;
+    left: 690px;
+    top: -1040px;
+    animation: 7s rot1 linear;
+}
+
+div.rot2{
+    width: 15px;
+    height: 30px;
+    background-color: black;
+    position: relative;
+    z-index: 101;
+    border-radius: 15px;
+    rotate: 240deg;
+    top: -1070px;
+    left: 705px;
+    animation: 7s rot2 linear;
+} 
+
+div.ruka1{
+    width: 20px;
+    height: 70px;
+    background-color: yellow;
+    position: relative;
+    z-index: 4;
+    border-radius: 15px;
+    top: -850px;
+    left: 650px;
+    rotate: 20deg;
+}
+
+div.ruka2{
+    width: 20px;
+    height: 70px;
+    background-color: yellow;
+    position: relative;
+    z-index: 4;
+    border-radius: 15px;
+    top: -920px;
+    left: 770px;
+    rotate: 160deg;
+    animation: 7s ruka2 linear;
+}
+
+@keyframes ruka2 {
+    0%{
+        transform: none;
+    }
+    25%{
+        transform: rotate(70deg) translate(12px, 30px);
+    }
+
+    50%{
+        transform: rotate(40deg) translate(12px, 30px);
+    }
+
+    75%{
+        transform: rotate(80deg) translate(12px, 30px);
+    }
+    
+    90%{
+        transform: rotate(180deg);
+    }
+
+    100%{
+        transform: none;
+    }
+}
+
+@keyframes glaz1 {
+    0%{
+        transform: none;
+    }
+    25%{
+        transform:translate(12px, 0px);
+    }
+
+    35%{
+        transform:translate(12px, 0px) scaleY(0.1);
+    }
+
+    50%{
+        transform: translate(12px, 0px);
+    }
+
+    75%{
+        transform: translate(12px, 0px);
+    }
+
+    100%{
+        transform: none;
+    }
+}
+
+@keyframes glaz2 {
+    0%{
+        transform: none;
+    }
+    25%{
+        transform: translate(12px, 0px);
+    }
+
+    35%{
+        transform:translate(12px, 0px) scaleY(0.1);
+    }
+
+    50%{
+        transform:  translate(12px, 0px);
+    }
+
+    75%{
+        transform: translate(12px,0px);
+    }
+
+    100%{
+        transform: none;
+    }
+}
+
+@keyframes rot1 {
+    0%{
+        transform: none;
+    }
+    25%{
+        transform: translate(3px, 10px);
+    }
+
+    50%{
+        transform:  translate(3px, 10px);
+    }
+
+    75%{
+        transform: translate(3px,10px);
+    }
+
+    100%{
+        transform: none;
+    }
+}
+
+@keyframes rot2 {
+    0%{
+        transform: none;
+    }
+    25%{
+        transform: translate(-9px, 10px);
+    }
+
+    50%{
+        transform:  translate(-9px, 10px);
+    }
+
+    75%{
+        transform: translate(-9px,10px);
+    }
+
+    100%{
+        transform: none;
+    }
+}

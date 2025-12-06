@@ -1,0 +1,331 @@
+.morning{
+    background-color: yellow;
+
+}
+
+.night{
+    background-color: black;
+}
+
+.first{
+    position: relative;
+    background-color: black;
+    top: 75px;
+    height: 100px;
+    left: -20px;
+    width: 1558px;
+}
+
+.second{
+    position: relative;
+    background-color: yellow;
+    top: 75px;
+    height: 100px;
+    left: -20px;
+    width: 1558px;
+}
+
+h1.one{
+    position: relative;
+    color: white;
+    left: 30px;
+    top: 25px;
+    
+}
+
+input.c{
+    position: relative;
+    left: 500px;
+    width: 600px;
+    height: 75px;
+    top: -55px;
+    border-radius: 20px;
+}
+
+button.a{
+    position: relative;
+    left: 530px;
+    top: -55px;
+    width: 200px;
+    height: 90px;
+    border-radius: 20px;
+}
+
+button.b{
+    position: relative;
+    left: 530px;
+    top: -55px;
+    width: 200px;
+    height: 90px;
+    border-radius: 20px;
+}
+
+h1.two{
+    background-color: black;
+    position: relative;
+    color: white;
+    text-align: center;
+    top: 150px;
+    border-radius: 20px;
+}
+
+div.second{
+    position: relative;
+    background-color: black;
+    top:150px;
+    left: 10px;
+    border-radius: 30px;
+    width: 1500px;
+    height: 300px;
+}
+
+div.bok1{
+    position: relative;
+    left: 100px;
+    top: 10px;
+    background-color: yellow;
+    width: 300px;
+    height: 280px;
+    border-radius: 20px;
+}
+
+img.img1{
+    position: relative;
+    width: 280px;
+    height: 150px;
+    border-radius: 20px;
+    left: 10px;
+    top: 10px;
+}
+
+h5.third{
+    position: relative;
+    left: 30px;
+}
+
+h5.fourth{
+    position: relative;
+    left: 50px;
+}
+
+button.but1{
+    position: relative;
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    top: -20px;
+    left: 60px;
+    width: 170px;
+    height: 40px;
+}
+
+div.bok2{
+    position: relative;
+    background-color: yellow;
+    width: 300px;
+    height: 280px;
+    top: -270px;
+    left: 420px;
+    border-radius: 20px;
+}
+
+img.img2{
+    position: relative;
+    width: 280px;
+    height: 150px;
+    border-radius: 20px;
+    left: 10px;
+    top: 10px;
+    
+}
+
+h5.fifth{
+    position: relative;
+    left: 60px;
+}
+
+h5.sixth{
+    position: relative;
+    left: 50px;
+}
+
+button.but2{
+    position: relative;
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    top: -20px;
+    left: 60px;
+    width: 170px;
+    height: 40px;
+}
+
+div.bok3{
+    position: relative;
+    background-color: yellow;
+    width: 300px;
+    height: 280px;
+    top: -550px;
+    left: 790px;
+    border-radius: 20px;
+}
+
+img.img3{
+    position: relative;
+    width: 280px;
+    height: 150px;
+    border-radius: 20px;
+    left: 10px;
+    top: 10px;
+    
+}
+
+h5.seventh{
+    position: relative;
+    left: 15px;
+}
+
+h5.eighth{
+    position: relative;
+    left: 50px;
+}
+
+button.but3{
+    position: relative;
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    top: -20px;
+    left: 60px;
+    width: 170px;
+    height: 40px;
+}
+
+div.bok4{
+    position: relative;
+    background-color: yellow;
+    width: 300px;
+    height: 280px;
+    top: -830px;
+    left: 1110px;
+    border-radius: 20px;
+}
+
+img.img4{
+    position: relative;
+    width: 280px;
+    height: 150px;
+    border-radius: 20px;
+    left: 10px;
+    top: 10px;
+    
+}
+
+h5.nineth{
+    position: relative;
+    left: 25px;
+}
+
+h5.tenth{
+    position: relative;
+    left: 50px;
+}
+
+button.but4{
+    position: relative;
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    top: -20px;
+    left: 60px;
+    width: 170px;
+    height: 40px;
+}
+
+.p{
+    position: relative;
+    background-color: yellow;
+    top: 75px;
+    height: 100px;
+    left: -20px;
+    width: 1558px;
+}
+
+.m{
+    background-color: yellow;
+    position: relative;
+    color: white;
+    text-align: center;
+    top: 150px;
+    border-radius: 20px;
+    
+}
+
+.i{
+    position: relative;
+    background-color: yellow;
+    top:150px;
+    left: 10px;
+    border-radius: 30px;
+    width: 1500px;
+    height: 300px;
+}
+
+.l{
+    position: relative;
+    left: 100px;
+    top: 10px;
+    background-color: black;
+    width: 300px;
+    height: 280px;
+    border-radius: 20px;
+}
+
+.qw{
+    position: relative;
+    background-color: black;
+    width: 300px;
+    height: 280px;
+    top: -270px;
+    left: 420px;
+    border-radius: 20px;
+}
+
+.qe{
+    position: relative;
+    background-color: black;
+    width: 300px;
+    height: 280px;
+    top: -550px;
+    left: 790px;
+    border-radius: 20px;
+}
+
+img.vl{
+    z-index: 10;
+    position: absolute;
+    width: 300px;
+    height: 200px;
+    left: -300px;
+}
+.reklama{
+    position: relative;
+    animation: aaa 10s linear infinite;
+}
+
+@keyframes aaa {
+    0%{
+        transform: translate(-300px, 0px);
+    }
+
+    50%{
+        transform: translate(50px, 0px);
+    }
+    75%{
+        transform: translate(50px,0px);
+    }
+
+    100%{
+        transform: translate(-300px, 0px);
+    }
+}

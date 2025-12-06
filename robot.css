@@ -1,0 +1,540 @@
+div.head{
+    width: 200px;
+    height: 200px;
+    background-color: grey;
+    border-radius: 150px;
+    margin-top: 100px;
+    margin-left: 600px;
+}
+
+div.eye1{
+    width: 20px;
+    height: 55px;
+    background-color: black;
+    border-radius: 10px;
+    margin-top: -150px;
+    margin-left: 640px;
+    position: absolute;
+    animation: eye1 2s linear infinite;
+}
+
+@keyframes eye1 {
+    0%{
+        transform: none;
+    }
+
+    25%{
+        transform: scaleY(0.2);
+    }
+
+    100%{
+        transform: none;
+    }
+}
+
+
+div.eye2{
+    width: 20px;
+    height: 55px;
+    background-color: black;
+    border-radius: 10px;
+    margin-top: -150px;
+    margin-left: 740px;
+    position: absolute;
+    animation: eye2 2s linear infinite;
+}
+
+@keyframes eye2 {
+    0%{
+        transform: none;
+    }
+
+    25%{
+        transform: scaleY(0.2);
+    }
+
+    100%{
+        transform: none;
+    }
+}
+
+div.pop{
+    width: 20px;
+    height: 50px;
+    background-color: grey;
+    border-radius: 10px;
+    margin-top: -240px;
+    margin-left: 690px;
+    position: absolute;
+    animation: pop 3s linear infinite;
+}
+
+@keyframes pop {
+    0%{
+        transform: none;
+    }
+
+    25%{
+        transform: rotate(40deg);
+    }
+
+    50%{transform: rotate(-35deg);
+    
+    }
+
+    100%{
+        transform: none;
+    }
+    
+}
+
+div.smile1{
+    width: 80px;
+    height: 10px;
+    background-color: black;
+    border-radius: 20px;
+    margin-top: -70px;
+    margin-left: 660px;
+    position: absolute;
+}
+
+div.smile2{
+    width: 30px;
+    height: 10px;
+    background-color: black;
+    border-radius: 20px;
+    margin-top: -70px;
+    margin-left: 640px;
+    position: absolute;
+    animation: smile2 4s linear infinite;
+}
+
+@keyframes smile2 {
+    
+    0%{
+        transform: none;
+    }
+
+    50%{
+        transform:translate(0px, -10px) rotate(40deg) scaleY(1.2);
+    }
+
+    100%{
+        transform: none;
+    }
+}
+
+div.smile3{
+    width: 30px;
+    height: 10px;
+    background-color: black;
+    border-radius: 20px;
+    margin-top: -70px;
+    margin-left: 730px;
+    position: absolute;
+    animation: smile3 4s linear infinite;
+}
+
+@keyframes smile3 {
+    
+    0%{
+        transform: none;
+    }
+
+    50%{
+        transform:translate(0px, -10px) rotate(-40deg) scaleY(1.2);
+    }
+
+    100%{
+        transform: none;
+    }
+}
+
+div.body{
+    width: 225px;
+    height: 400px;
+    position: absolute;
+    background-color: grey;
+    border-radius: 200px;
+    margin-top: -10px;
+    margin-left: 585px;
+}
+
+div.point{
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    background-color: red;
+    border-radius: 20px;
+    margin-top: 25px;
+    margin-left: 745px;
+    animation: mig1 3s linear infinite;
+}
+
+div.point2{
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    background-color: red;
+    border-radius: 20px;
+    margin-top: 25px;
+    margin-left: 715px;
+    animation: mig1 3s linear infinite;
+}
+
+div.point3{
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    background-color: red;
+    border-radius: 20px;
+    margin-top: 25px;
+    margin-left: 685px;
+    animation: mig1 3s linear infinite;
+}
+
+@keyframes mig1 {
+    0%{
+        transform: none;
+    }
+
+    25%{
+        transform: none;
+        background-color: brown;
+    }
+
+    50%{
+        transform: none;
+        background-color: orange;
+    }
+
+    75%{
+        transform: none;
+        background-color: yellow;
+    }
+
+    100%{
+        transform: none;
+    }
+}
+
+div.sholder1{
+    width: 130px;
+    height: 35px;
+    position: absolute;
+    background-color: grey;
+    margin-top: 0px;
+    margin-left: 530px;
+    border-radius: 20px;
+}
+
+div.sholder2{
+    width: 130px;
+    height: 35px;
+    position: absolute;
+    background-color: grey;
+    margin-top: 0px;
+    margin-left: 740px;
+    border-radius: 20px;
+}
+
+div.point4{
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    background-color: red;
+    border-radius: 20px;
+    margin-top: 25px;
+    margin-left: 745px;
+    animation: mig1 3s linear infinite;
+}
+
+div.hand{
+    width: 40px;
+    height: 200px;
+    position: absolute;
+    background-color: grey;
+    border-radius: 20px;
+    margin-left: 540px;
+    animation: rot 8s linear infinite;
+}
+div.hand2{
+    width: 40px;
+    height: 150px;
+    position: absolute;
+    background-color: grey;
+    border-radius: 20px;
+    margin-top: 167px;
+    margin-left: 0px;
+    animation: rot2 8s linear infinite;
+}
+div.hand3{
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    background-color: black;
+    border-radius: 60px;
+    margin-top: 137px;
+    margin-left: -10px;
+}
+
+@keyframes rot {
+    0%{
+        transform: none;
+    }
+
+    33%{
+        transform:rotate(10deg);
+    }
+    66%{
+        transform: rotate(0deg);
+    }
+
+    100%{
+        transform: none;
+    }
+    
+}
+
+@keyframes rot2 {
+    0%{
+        transform: none;
+    }
+
+    33%{
+        transform:translate(-60px, -100px) rotate(140deg);
+    }
+
+    44%{
+        transform:translate(-60px, -100px) rotate(120deg);
+    }
+
+    55%{
+        transform:translate(-50px, -110px) rotate(160deg);
+    }
+
+    66%{
+        transform: rotate(0deg);
+    }
+
+    100%{
+        transform: none;
+    }
+    
+}
+
+div.hand4{
+    width: 40px;
+    height: 200px;
+    position: absolute;
+    background-color: grey;
+    border-radius: 20px;
+    margin-left: 820px;
+    animation: rot3 8s linear infinite;
+}
+
+div.hand5{
+    width: 40px;
+    height: 150px;
+    position: absolute;
+    background-color: grey;
+    border-radius: 20px;
+    margin-top: 167px;
+    margin-left: 0px;
+    animation: rot4 8s linear infinite;
+}
+
+div.hand6{
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    background-color: black;
+    border-radius: 60px;
+    margin-top: 137px;
+    margin-left: -10px;
+}
+
+@keyframes rot3 {
+    0%{
+        transform: none;
+    }
+
+    33%{
+        transform: rotate(-30deg);
+    }
+
+    66%{
+        transform: rotate(0deg);
+    }
+
+    100%{
+        transform: none;
+    }
+}
+
+@keyframes rot4 {
+    0%{
+        transform: none;
+    }
+
+    33%{
+        transform:translate(-50px, -10px) rotate(60deg);
+    }
+    66%{
+        transform: rotate(0deg);
+    }
+
+    100%{
+        transform: none;
+    }
+}
+
+div.leg{
+    width: 40px;
+    height: 250px;
+    position: absolute;
+    background-color: grey;
+    border-radius: 20px;
+    margin-top: 340px;
+    margin-left: 620px;
+    animation: dwig 4s linear infinite;
+}
+
+div.leg2{
+    width: 40px;
+    height: 200px;
+    position: absolute;
+    background-color: grey;
+    border-radius: 20px;
+    margin-top: 200px;
+    animation: dwig2 3s linear infinite;
+}
+
+div.leg3{
+    width: 80px;
+    height: 50px;
+    position: absolute;
+    background-color: black;
+    border-radius: 20px;
+    margin-top: 180px;
+    margin-left: -40px;
+}
+
+@keyframes dwig {
+    0%{
+        transform: none;
+    }
+
+    33%{
+        transform: rotate(20deg);
+    }
+
+    50%{
+        transform: rotate(10deg);
+    }
+
+    66%{
+        transform: rotate(0deg);
+    }
+
+    100%{
+        transform: none;
+    }
+}
+
+@keyframes dwig2 {
+    0%{
+        transform: none;
+    }
+
+    33%{
+        transform:translate(50px, 0px) rotate(-40deg);
+    }
+
+    66%{
+        transform: rotate(none);
+    }
+
+    100%{
+        transform: none;
+    }
+}
+
+div.leg4{
+    width: 40px;
+    height: 250px;
+    position: absolute;
+    background-color: grey;
+    border-radius: 20px;
+    margin-top: 340px;
+    margin-left: 720px;
+    animation: dwig3 4s linear infinite;
+}
+
+div.leg5{
+    width: 40px;
+    height: 200px;  
+    position: absolute;
+    background-color: grey;
+    border-radius: 20px;
+    margin-top: 200px;
+    animation: dwig4 3s linear infinite;
+}
+
+div.leg6{
+    width: 80px;
+    height: 50px;
+    position: absolute;
+    background-color: black;
+    border-radius: 20px;
+    margin-top: 180px;
+    margin-left: -40px;
+}
+
+@keyframes dwig3 {
+    0%{
+        transform: none;
+    }
+
+    33%{
+        transform: rotate(0deg);
+    }
+
+    50%{
+        transform: rotate(20deg);
+    }
+
+    66%{
+        transform: rotate(10deg);
+    }
+
+    99%{
+        transform: rotate(0deg);
+    }
+
+    100%{
+        transform: none;
+    }
+}
+
+@keyframes dwig4 {
+    0%{
+        transform: none;
+    }
+
+    33%{
+        transform: rotate(0deg);
+    }
+
+    66%{
+        transform:translate(50px, 0px) rotate(-40deg);
+    }
+
+    99%{
+        transform: rotate(0deg);
+    }
+
+    100%{
+        transform: none;
+    }
+}
